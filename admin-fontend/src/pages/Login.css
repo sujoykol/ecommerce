@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  height: 100vh;
+  margin: 0;
+}
+
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+.login-box {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 380px;
+  box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.15);
+  margin-top: 100px;
+}
+
+.login-box h2 {
+  font-weight: 600;
+  color: #333;
+}
+
+.form-group label {
+  font-weight: 500;
+  color: #555;
+}
+
+.form-control {
+  border-radius: 8px;
+  padding: 0.7rem;
+  border: 1px solid #ccc;
+  transition: 0.2s;
+}
+
+.form-control:focus {
+  border-color: #4facfe;
+  box-shadow: 0px 0px 5px rgba(79, 172, 254, 0.5);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  border: none;
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #3b82f6, #06b6d4);
+}
